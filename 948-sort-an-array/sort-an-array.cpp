@@ -42,9 +42,7 @@ void heapify(vector<int>&arr,int n,int i){
 }
 void heapSort(vector<int>&arr){
     int n=arr.size();
-    for(int i=(n/2)-1;i>=0;i--){
-        heapify(arr,n,i);
-        }
+   
     while(n-1>0){
         swap(arr[0],arr[n-1]);
         n--;
@@ -54,6 +52,9 @@ void heapSort(vector<int>&arr){
 
     vector<int> sortArray(vector<int>& nums) {
         int n=nums.size();
+         for(int i=(n/2)-1;i>=0;i--){
+        heapify(nums,n,i);
+        }
         
         heapSort(nums);
         return nums;
